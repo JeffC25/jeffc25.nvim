@@ -205,6 +205,10 @@
       "rev": "8ce9732651ec18cdaa95861f6315e24d1b246393",
       "src": "https://github.com/JeffC25/season.nvim"
     },
+    "smart-splits.nvim": {
+      "rev": "ec76708f1617ef9e2ac353357fe52d2c997a0f06",
+      "src": "https://github.com/mrjones2014/smart-splits.nvim"
+    },
     "solarized.nvim": {
       "rev": "a8085e29883ddcfb39bd46197eb32ef00df05368",
       "src": "https://github.com/maxmx03/solarized.nvim"

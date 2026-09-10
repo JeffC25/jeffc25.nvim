@@ -42,10 +42,11 @@ require('plugins.ui.zen')
 -- Misc.
 require('plugins.utils.mini')
 require('plugins.utils.session')
-require('plugins.utils.tmux')
+require('plugins.utils.smart-splits')
 require('plugins.utils.which-key')
 require('plugins.utils.vim-sleuth')
 
+-- require('plugins.utils.tmux')
 -- require('plugins.nav.flash'),
 -- require('plugins.nav.arrow'),
 -- require('plugins.lsp.cmp'),

@@ -37,19 +37,6 @@ vim.api.nvim_create_autocmd('FileType', {
 -- NOTE: Won't work in all terminal emulators/tmux/etc.
 vim.keymap.set('t', '<Esc><Esc>', '<C-\\><C-n>', { desc = 'Exit terminal mode' })
 
--- Use CTRL+<hjkl> to switch between windows
--- See `:help wincmd` for list of all window commands
-vim.keymap.set('n', '<C-h>', '<C-w>h', { desc = 'Move focus to the left window' })
-vim.keymap.set('n', '<C-l>', '<C-w>l', { desc = 'Move focus to the right window' })
-vim.keymap.set('n', '<C-j>', '<C-w>j', { desc = 'Move focus to the lower window' })
-vim.keymap.set('n', '<C-k>', '<C-w>k', { desc = 'Move focus to the upper window' })
-
--- Resizing windows
-vim.keymap.set('n', '<A-Left>', '<C-w><')
-vim.keymap.set('n', '<A-Right>', '<C-w>>')
-vim.keymap.set('n', '<A-Up>', '<C-w>+')
-vim.keymap.set('n', '<A-Down>', '<C-w>-')
-
 -- Map CTRL + / to act like `gc` (toggle comments)
 vim.api.nvim_set_keymap('n', '<C-/>', 'gcc', { noremap = false, silent = true })
 vim.api.nvim_set_keymap('v', '<C-/>', 'gc', { noremap = false, silent = true })
