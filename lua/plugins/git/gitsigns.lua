@@ -40,26 +40,26 @@ gitsigns.setup({
 
     -- Actions
     -- visual mode
-    map('v', '<leader>Gs', function()
+    map('v', '<leader>gs', function()
       gitsigns.stage_hunk({ vim.fn.line('.'), vim.fn.line('v') })
     end, { desc = 'git [s]tage hunk' })
-    map('v', '<leader>Gr', function()
+    map('v', '<leader>gr', function()
       gitsigns.reset_hunk({ vim.fn.line('.'), vim.fn.line('v') })
     end, { desc = 'git [r]eset hunk' })
     -- normal mode
-    map('n', '<leader>Gs', gitsigns.stage_hunk, { desc = 'git [s]tage hunk' })
-    map('n', '<leader>GS', gitsigns.stage_buffer, { desc = 'git [S]tage buffer' })
-    map('n', '<leader>Gr', gitsigns.reset_hunk, { desc = 'git [r]eset hunk' })
-    map('n', '<leader>GR', gitsigns.reset_buffer, { desc = 'git [R]eset buffer' })
-    map('n', '<leader>Gp', gitsigns.preview_hunk_inline, { desc = 'git [p]review hunk' })
-    map('n', '<leader>Gb', gitsigns.blame_line, { desc = 'git [b]lame line' })
-    map('n', '<leader>GB', gitsigns.blame, { desc = 'git [B]lame buffer' })
-    map('n', '<leader>Gd', gitsigns.diffthis, { desc = 'git [d]iff against index' })
-    map('n', '<leader>GD', function()
+    map('n', '<leader>gs', gitsigns.stage_hunk, { desc = 'git [s]tage hunk' })
+    map('n', '<leader>gS', gitsigns.stage_buffer, { desc = 'git [S]tage buffer' })
+    map('n', '<leader>gr', gitsigns.reset_hunk, { desc = 'git [r]eset hunk' })
+    map('n', '<leader>gR', gitsigns.reset_buffer, { desc = 'git [R]eset buffer' })
+    map('n', '<leader>gp', gitsigns.preview_hunk_inline, { desc = 'git [p]review hunk' })
+    map('n', '<leader>gb', gitsigns.blame_line, { desc = 'git [b]lame line' })
+    map('n', '<leader>gB', gitsigns.blame, { desc = 'git [B]lame buffer' })
+    map('n', '<leader>gd', gitsigns.diffthis, { desc = 'git [d]iff against index' })
+    map('n', '<leader>gD', function()
       gitsigns.diffthis('@')
     end, { desc = 'git [D]iff against last commit' })
     -- Toggles
-    map('n', '<leader>Gtb', gitsigns.toggle_current_line_blame, { desc = 'git [T]oggle git show [b]lame line' })
+    map('n', '<leader>gtb', gitsigns.toggle_current_line_blame, { desc = 'git [T]oggle git show [b]lame line' })
   end,
 })
 

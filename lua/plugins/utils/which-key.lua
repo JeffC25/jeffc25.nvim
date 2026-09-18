@@ -53,7 +53,7 @@ require('which-key').setup({
     { '<leader>w', group = '[W]orkspace' },
     { '<leader>t', group = '[T]ab' },
     { '<leader>T', group = '[T]oggle' },
-    { '<leader>h', group = 'Git [H]unk', mode = { 'n', 'v' } },
+    { '<leader>h', group = '[G]it', mode = { 'n', 'v' } },
   },
 })
 
