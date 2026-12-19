@@ -36,6 +36,7 @@ require('plugins.ui.theme')
 require('plugins.ui.todo-comments')
 require('plugins.ui.icons')
 require('plugins.ui.indent-guides')
+require('plugins.ui.markdown')
 require('plugins.ui.twilight')
 require('plugins.ui.zen')
 
