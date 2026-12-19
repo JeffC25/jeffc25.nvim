@@ -60,3 +60,5 @@ require('blink.cmp').setup({
   -- See the fuzzy documentation for more information
   fuzzy = { implementation = 'prefer_rust_with_warning' },
 })
+
+-- vim: ts=2 sts=2 sw=2 et
