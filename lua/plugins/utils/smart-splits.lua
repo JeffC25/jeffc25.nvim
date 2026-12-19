@@ -1,9 +1,14 @@
 local pack = require('pack')
 pack.add({ pack.gh('smart-splits-nvim/smart-splits.nvim') })
+pack.add({ pack.gh('rawnly/smart-splits-backend-rex') })
+
+local rex = require('smart-splits-backend-rex')
+rex.setup({ bin = 'rex' })
 
 local smart_splits = require('smart-splits')
 smart_splits.setup({
-  at_edge = 'stop',
+  move = { at_edge = 'stop'} ,
+  mux = { backend = 'smart-splits-backend-rex' },
 })
 
 -- Use CTRL+<hjkl> to switch between windows
