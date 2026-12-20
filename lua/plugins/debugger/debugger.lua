@@ -23,3 +23,5 @@ end
 
 vim.keymap.set('n', '<Leader>db', dap.toggle_breakpoint, { desc = 'Toggle debugger breakpoint' })
 vim.keymap.set('n', '<Leader>dc', dap.continue, { desc = 'Continue debugger' })
+
+-- vim: ts=2 sts=2 sw=2 et
