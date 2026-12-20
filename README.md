@@ -1,8 +1,10 @@
 # My Neovim Config
 
-Requires Neovim v0.12
+Requires Neovim v0.13
 
-Note: Neovim v0.11 version also [available](https://github.com/JeffC25/jeffc25.nvim/tree/0.11)
+Neovim v0.12 version available [here](https://github.com/JeffC25/jeffc25.nvim/tree/0.12)
+
+Neovim v0.11 version available [here](https://github.com/JeffC25/jeffc25.nvim/tree/0.11)
 
 ## Install
 
