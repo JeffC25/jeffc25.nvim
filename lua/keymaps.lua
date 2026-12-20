@@ -71,4 +71,14 @@ vim.keymap.set('n', '<leader>fp', ":echo expand('%:p')<CR>", { desc = 'Show full
 vim.keymap.set('n', '<leader>cq', ':cclose<CR>', { desc = '[C]lose [Q]uickfix window' })
 vim.keymap.set('n', '<leader>cl', ':lclose<CR>', { desc = '[C]lose [L]oclist window' })
 
+-- Clear multicursors (default is <C-l>)
+vim.keymap.set("n", "<Esc>", function()
+  local mc_ns = vim.api.nvim_create_namespace("nvim.multicursor")
+  if #vim.api.nvim_buf_get_extmarks(0, mc_ns, 0, -1, {}) > 0 then
+    vim.api.nvim_buf_clear_namespace(0, mc_ns, 0, -1)
+  else
+    vim.cmd("nohlsearch")
+  end
+end, { desc = "Clear multicursors or search highlight" })
+
 -- vim: ts=2 sts=2 sw=2 et
